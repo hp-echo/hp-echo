@@ -88,31 +88,31 @@
         </style>
     </defs>
     <g class="world-sway"><path d="M 400.00 -425.00 L 450.00 -400.00 L 400.00 -375.00 L 350.00 -400.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.7111966417032483s">
+<g class="grass-anim" style="animation-delay: -0.20197054814259063s">
 <circle cx="396.39" cy="-397.28" r="2" fill="#c7ceea" />
 </g>
 <path d="M 450.00 -400.00 L 500.00 -375.00 L 450.00 -350.00 L 400.00 -375.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 500.00 -375.00 L 550.00 -350.00 L 500.00 -325.00 L 450.00 -350.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 550.00 -350.00 L 600.00 -325.00 L 550.00 -300.00 L 500.00 -325.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.955957430639316s">
+<g class="grass-anim" style="animation-delay: -0.1318584080426679s">
 <path d="M 499.54 -350.87 L 496.54 -354.87 M 499.54 -350.87 L 501.54 -355.87" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 600.00 -325.00 L 650.00 -300.00 L 600.00 -275.00 L 550.00 -300.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 650.00 -300.00 L 700.00 -275.00 L 650.00 -250.00 L 600.00 -275.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 700.00 -275.00 L 750.00 -250.00 L 700.00 -225.00 L 650.00 -250.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.5494214063794183s">
+<g class="grass-anim" style="animation-delay: -1.2577730806229745s">
 <path d="M 642.93 -265.92 L 639.93 -269.92 M 642.93 -265.92 L 644.93 -270.92" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 750.00 -250.00 L 800.00 -225.00 L 750.00 -200.00 L 700.00 -225.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 800.00 -225.00 L 850.00 -200.00 L 800.00 -175.00 L 750.00 -200.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 850.00 -200.00 L 900.00 -175.00 L 850.00 -150.00 L 800.00 -175.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.6974813689337112s">
+<g class="grass-anim" style="animation-delay: -0.8722877201846402s">
 <path d="M 790.96 -201.87 L 787.96 -205.87 M 790.96 -201.87 L 792.96 -206.87" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 900.00 -175.00 L 950.00 -150.00 L 900.00 -125.00 L 850.00 -150.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 950.00 -150.00 L 1000.00 -125.00 L 950.00 -100.00 L 900.00 -125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 1000.00 -125.00 L 1050.00 -100.00 L 1000.00 -75.00 L 950.00 -100.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.2463846212409435s">
+<g class="grass-anim" style="animation-delay: -1.0598316871960063s">
 </g>
 <path d="M 1050.00 -100.00 L 1100.00 -75.00 L 1050.00 -50.00 L 1000.00 -75.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 1100.00 -75.00 L 1150.00 -50.00 L 1100.00 -25.00 L 1050.00 -50.00 Z" style="fill:#81c784; stroke:none;" />
@@ -121,16 +121,16 @@
 <path d="M 350.00 -400.00 L 400.00 -375.00 L 350.00 -350.00 L 300.00 -375.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 400.00 -375.00 L 450.00 -350.00 L 400.00 -325.00 L 350.00 -350.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 450.00 -350.00 L 500.00 -325.00 L 450.00 -300.00 L 400.00 -325.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.3073092415991483s">
+<g class="grass-anim" style="animation-delay: -1.584479364449227s">
 <path d="M 394.64 -348.14 L 391.64 -352.14 M 394.64 -348.14 L 396.64 -353.14" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 500.00 -325.00 L 550.00 -300.00 L 500.00 -275.00 L 450.00 -300.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.2667346251842071s">
+<g class="grass-anim" style="animation-delay: -1.891601740704788s">
 <path d="M 450.93 -316.98 L 447.93 -320.98 M 450.93 -316.98 L 452.93 -321.98" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 550.00 -300.00 L 600.00 -275.00 L 550.00 -250.00 L 500.00 -275.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 600.00 -275.00 L 650.00 -250.00 L 600.00 -225.00 L 550.00 -250.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.5928991572788056s">
+<g class="grass-anim" style="animation-delay: -0.6779316498080394s">
 <path d="M 590.02 -252.12 L 587.02 -256.12 M 590.02 -252.12 L 592.02 -257.12" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 650.00 -250.00 L 700.00 -225.00 L 650.00 -200.00 L 600.00 -225.00 Z" style="fill:#81c784; stroke:none;" />
@@ -144,11 +144,11 @@
 <path d="M 1050.00 -50.00 L 1100.00 -25.00 L 1050.00 0.00 L 1000.00 -25.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 1100.00 -25.00 L 1150.00 0.00 L 1100.00 25.00 L 1050.00 0.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 1150.00 0.00 L 1200.00 25.00 L 1150.00 50.00 L 1100.00 25.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.5931982120295787s">
+<g class="grass-anim" style="animation-delay: -1.8062904512722078s">
 <path d="M 1094.82 3.81 L 1091.82 -0.19 M 1094.82 3.81 L 1096.82 -1.19" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 300.00 -375.00 L 350.00 -350.00 L 300.00 -325.00 L 250.00 -350.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.5871208414299s">
+<g class="grass-anim" style="animation-delay: -1.1103723643537775s">
 <path d="M 282.34 -341.37 L 279.34 -345.37 M 282.34 -341.37 L 284.34 -346.37" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 350.00 -350.00 L 400.00 -325.00 L 350.00 -300.00 L 300.00 -325.00 Z" style="fill:#81c784; stroke:none;" />
@@ -176,6 +176,7 @@
 <path d="M 560.00 -205.00 L 550.00 -210.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 540.00 -245.00 L 550.00 -240.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 510.00 -230.00 L 520.00 -225.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
+<circle cx="550" cy="-225" r="4" fill="#9C27B0" stroke="white" stroke-width="1" class="citizen" style="animation-delay: -0.9767808492829259s" />
 <path d="M 600.00 -225.00 L 650.00 -200.00 L 600.00 -175.00 L 550.00 -200.00 Z" style="fill:#bdc3c7; stroke:none;" />
 <path d="M 600.00 -215.00 L 630.00 -200.00 L 600.00 -185.00 L 570.00 -200.00" style="fill:#34495e; stroke:none;" />
 <path d="M 630.00 -200.00 L 600.00 -185.00 L 610.00 -180.00 L 640.00 -195.00" style="fill:#34495e; stroke:none;" />
@@ -187,7 +188,6 @@
 <path d="M 610.00 -180.00 L 600.00 -185.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 590.00 -220.00 L 600.00 -215.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 560.00 -205.00 L 570.00 -200.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
-<circle cx="600" cy="-200" r="4" fill="#FF9800" stroke="white" stroke-width="1" class="citizen" style="animation-delay: -0.16953014290600865s" />
 <path d="M 650.00 -200.00 L 700.00 -175.00 L 650.00 -150.00 L 600.00 -175.00 Z" style="fill:#bdc3c7; stroke:none;" />
 <path d="M 650.00 -190.00 L 680.00 -175.00 L 650.00 -160.00 L 620.00 -175.00" style="fill:#34495e; stroke:none;" />
 <path d="M 680.00 -175.00 L 650.00 -160.00 L 660.00 -155.00 L 690.00 -170.00" style="fill:#34495e; stroke:none;" />
@@ -221,7 +221,7 @@
 <path d="M 760.00 -105.00 L 750.00 -110.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 740.00 -145.00 L 750.00 -140.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 710.00 -130.00 L 720.00 -125.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
-<circle cx="750" cy="-125" r="4" fill="#F44336" stroke="white" stroke-width="1" class="citizen" style="animation-delay: -0.8319911045858903s" />
+<circle cx="750" cy="-125" r="4" fill="#9C27B0" stroke="white" stroke-width="1" class="citizen" style="animation-delay: -0.8946891864634962s" />
 <path d="M 800.00 -125.00 L 850.00 -100.00 L 800.00 -75.00 L 750.00 -100.00 Z" style="fill:#bdc3c7; stroke:none;" />
 <path d="M 800.00 -115.00 L 830.00 -100.00 L 800.00 -85.00 L 770.00 -100.00" style="fill:#34495e; stroke:none;" />
 <path d="M 830.00 -100.00 L 800.00 -85.00 L 810.00 -80.00 L 840.00 -95.00" style="fill:#34495e; stroke:none;" />
@@ -280,13 +280,13 @@
 <path d="M 1050.00 0.00 L 1100.00 25.00 L 1050.00 50.00 L 1000.00 25.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 1100.00 25.00 L 1150.00 50.00 L 1100.00 75.00 L 1050.00 50.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 250.00 -350.00 L 300.00 -325.00 L 250.00 -300.00 L 200.00 -325.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.1911616818886783s">
+<g class="grass-anim" style="animation-delay: -1.9898858791992662s">
 <path d="M 215.37 -337.79 L 212.37 -341.79 M 215.37 -337.79 L 217.37 -342.79" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 300.00 -325.00 L 350.00 -300.00 L 300.00 -275.00 L 250.00 -300.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 350.00 -300.00 L 400.00 -275.00 L 350.00 -250.00 L 300.00 -275.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 400.00 -275.00 L 450.00 -250.00 L 400.00 -225.00 L 350.00 -250.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.5682938235452344s">
+<g class="grass-anim" style="animation-delay: -1.2801293181607751s">
 <path d="M 359.50 -271.68 L 356.50 -275.68 M 359.50 -271.68 L 361.50 -276.68" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 450.00 -250.00 L 500.00 -225.00 L 450.00 -200.00 L 400.00 -225.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -303,11 +303,11 @@
 <path d="M 500.00 -225.00 L 550.00 -200.00 L 500.00 -175.00 L 450.00 -200.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 550.00 -200.00 L 600.00 -175.00 L 550.00 -150.00 L 500.00 -175.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 600.00 -175.00 L 650.00 -150.00 L 600.00 -125.00 L 550.00 -150.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.459487976413581s">
+<g class="grass-anim" style="animation-delay: -0.4686705746948929s">
 <path d="M 608.45 -142.86 L 605.45 -146.86 M 608.45 -142.86 L 610.45 -147.86" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 650.00 -150.00 L 700.00 -125.00 L 650.00 -100.00 L 600.00 -125.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.3886361652013293s">
+<g class="grass-anim" style="animation-delay: -1.259970872808211s">
 <circle cx="654.53" cy="-136.55" r="2" fill="#ffb7b2" />
 </g>
 <path d="M 700.00 -125.00 L 750.00 -100.00 L 700.00 -75.00 L 650.00 -100.00 Z" style="fill:#81c784; stroke:none;" />
@@ -315,7 +315,7 @@
 <path d="M 800.00 -75.00 L 850.00 -50.00 L 800.00 -25.00 L 750.00 -50.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 850.00 -50.00 L 900.00 -25.00 L 850.00 0.00 L 800.00 -25.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 900.00 -25.00 L 950.00 0.00 L 900.00 25.00 L 850.00 0.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.8496140015139366s">
+<g class="grass-anim" style="animation-delay: -1.8845797586344821s">
 <path d="M 847.91 -18.93 L 844.91 -22.93 M 847.91 -18.93 L 849.91 -23.93" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 950.00 0.00 L 1000.00 25.00 L 950.00 50.00 L 900.00 25.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -332,15 +332,15 @@
 <path d="M 1000.00 25.00 L 1050.00 50.00 L 1000.00 75.00 L 950.00 50.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 1050.00 50.00 L 1100.00 75.00 L 1050.00 100.00 L 1000.00 75.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 200.00 -325.00 L 250.00 -300.00 L 200.00 -275.00 L 150.00 -300.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.9048439171762324s">
+<g class="grass-anim" style="animation-delay: -1.654403994800934s">
 <circle cx="200.20" cy="-302.77" r="2" fill="#ffb7b2" />
 </g>
 <path d="M 250.00 -300.00 L 300.00 -275.00 L 250.00 -250.00 L 200.00 -275.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.5998866167841095s">
+<g class="grass-anim" style="animation-delay: -0.6859371494196591s">
 <circle cx="239.74" cy="-282.95" r="2" fill="#ffdac1" />
 </g>
 <path d="M 300.00 -275.00 L 350.00 -250.00 L 300.00 -225.00 L 250.00 -250.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.020203528513342173s">
+<g class="grass-anim" style="animation-delay: -0.8314504459412788s">
 </g>
 <path d="M 350.00 -250.00 L 400.00 -225.00 L 350.00 -200.00 L 300.00 -225.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 400.00 -225.00 L 450.00 -200.00 L 400.00 -175.00 L 350.00 -200.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -358,11 +358,11 @@
 <path d="M 500.00 -175.00 L 550.00 -150.00 L 500.00 -125.00 L 450.00 -150.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 550.00 -150.00 L 600.00 -125.00 L 550.00 -100.00 L 500.00 -125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 600.00 -125.00 L 650.00 -100.00 L 600.00 -75.00 L 550.00 -100.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.8620659736962408s">
+<g class="grass-anim" style="animation-delay: -0.39327895690425807s">
 <path d="M 571.23 -116.25 L 568.23 -120.25 M 571.23 -116.25 L 573.23 -121.25" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 650.00 -100.00 L 700.00 -75.00 L 650.00 -50.00 L 600.00 -75.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.43689965315345125s">
+<g class="grass-anim" style="animation-delay: -1.3940704694061168s">
 <path d="M 592.14 -87.01 L 589.14 -91.01 M 592.14 -87.01 L 594.14 -92.01" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 700.00 -75.00 L 750.00 -50.00 L 700.00 -25.00 L 650.00 -50.00 Z" style="fill:#66bb6a; stroke:none;" />
@@ -386,7 +386,7 @@
 <path d="M 200.00 -275.00 L 250.00 -250.00 L 200.00 -225.00 L 150.00 -250.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 250.00 -250.00 L 300.00 -225.00 L 250.00 -200.00 L 200.00 -225.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 300.00 -225.00 L 350.00 -200.00 L 300.00 -175.00 L 250.00 -200.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.0953609372414868s">
+<g class="grass-anim" style="animation-delay: -0.6622194340435994s">
 <path d="M 241.45 -212.49 L 238.45 -216.49 M 241.45 -212.49 L 243.45 -217.49" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 350.00 -200.00 L 400.00 -175.00 L 350.00 -150.00 L 300.00 -175.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -401,21 +401,21 @@
 <path d="M 380.00 -175.00 L 350.00 -160.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 350.00 -190.00 L 320.00 -175.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 400.00 -175.00 L 450.00 -150.00 L 400.00 -125.00 L 350.00 -150.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.0210434606736232s">
+<g class="grass-anim" style="animation-delay: -0.09026884740726393s">
 <path d="M 344.24 -163.03 L 341.24 -167.03 M 344.24 -163.03 L 346.24 -168.03" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 450.00 -150.00 L 500.00 -125.00 L 450.00 -100.00 L 400.00 -125.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.5272087795585763s">
+<g class="grass-anim" style="animation-delay: -1.255758055145932s">
 <path d="M 407.08 -141.45 L 404.08 -145.45 M 407.08 -141.45 L 409.08 -146.45" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 500.00 -125.00 L 550.00 -100.00 L 500.00 -75.00 L 450.00 -100.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.3795094353626731s">
+<g class="grass-anim" style="animation-delay: -0.4806689235541832s">
 <circle cx="480.40" cy="-108.31" r="2" fill="#c7ceea" />
 </g>
 <path d="M 550.00 -100.00 L 600.00 -75.00 L 550.00 -50.00 L 500.00 -75.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M 600.00 -75.00 L 650.00 -50.00 L 600.00 -25.00 L 550.00 -50.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 650.00 -50.00 L 700.00 -25.00 L 650.00 0.00 L 600.00 -25.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.7924841852817346s">
+<g class="grass-anim" style="animation-delay: -1.3777265971410764s">
 <path d="M 637.47 -17.61 L 634.47 -21.61 M 637.47 -17.61 L 639.47 -22.61" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 700.00 -25.00 L 750.00 0.00 L 700.00 25.00 L 650.00 0.00 Z" style="fill:#66bb6a; stroke:none;" />
@@ -433,17 +433,17 @@
 <path d="M 880.00 75.00 L 850.00 90.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 850.00 60.00 L 820.00 75.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 900.00 75.00 L 950.00 100.00 L 900.00 125.00 L 850.00 100.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.736328542905265s">
+<g class="grass-anim" style="animation-delay: -0.2589041116278059s">
 <path d="M 848.22 89.76 L 845.22 85.76 M 848.22 89.76 L 850.22 84.76" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 950.00 100.00 L 1000.00 125.00 L 950.00 150.00 L 900.00 125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 100.00 -275.00 L 150.00 -250.00 L 100.00 -225.00 L 50.00 -250.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 150.00 -250.00 L 200.00 -225.00 L 150.00 -200.00 L 100.00 -225.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.2977991139874523s">
+<g class="grass-anim" style="animation-delay: -0.16784361766447065s">
 <circle cx="144.30" cy="-232.68" r="2" fill="#e2f0cb" />
 </g>
 <path d="M 200.00 -225.00 L 250.00 -200.00 L 200.00 -175.00 L 150.00 -200.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.983699327072538s">
+<g class="grass-anim" style="animation-delay: -1.7225317732802905s">
 <circle cx="205.96" cy="-200.76" r="2" fill="#c7ceea" />
 </g>
 <path d="M 250.00 -200.00 L 300.00 -175.00 L 250.00 -150.00 L 200.00 -175.00 Z" style="fill:#81c784; stroke:none;" />
@@ -481,16 +481,16 @@
 <path d="M 850.00 100.00 L 900.00 125.00 L 850.00 150.00 L 800.00 125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 900.00 125.00 L 950.00 150.00 L 900.00 175.00 L 850.00 150.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 50.00 -250.00 L 100.00 -225.00 L 50.00 -200.00 L 0.00 -225.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.8021247448007898s">
+<g class="grass-anim" style="animation-delay: -0.4517677677830718s">
 <path d="M 46.24 -233.44 L 43.24 -237.44 M 46.24 -233.44 L 48.24 -238.44" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 100.00 -225.00 L 150.00 -200.00 L 100.00 -175.00 L 50.00 -200.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 150.00 -200.00 L 200.00 -175.00 L 150.00 -150.00 L 100.00 -175.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.4181981287330956s">
+<g class="grass-anim" style="animation-delay: -1.4199833525934067s">
 <path d="M 107.63 -192.38 L 104.63 -196.38 M 107.63 -192.38 L 109.63 -197.38" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 200.00 -175.00 L 250.00 -150.00 L 200.00 -125.00 L 150.00 -150.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.9871956533453228s">
+<g class="grass-anim" style="animation-delay: -1.4526443983250388s">
 <path d="M 171.41 -161.42 L 168.41 -165.42 M 171.41 -161.42 L 173.41 -166.42" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 250.00 -150.00 L 300.00 -125.00 L 250.00 -100.00 L 200.00 -125.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -505,18 +505,18 @@
 <path d="M 280.00 -125.00 L 250.00 -110.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 250.00 -140.00 L 220.00 -125.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 300.00 -125.00 L 350.00 -100.00 L 300.00 -75.00 L 250.00 -100.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.1882025449361007s">
+<g class="grass-anim" style="animation-delay: -0.7057355362424043s">
 <path d="M 261.94 -110.47 L 258.94 -114.47 M 261.94 -110.47 L 263.94 -115.47" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 350.00 -100.00 L 400.00 -75.00 L 350.00 -50.00 L 300.00 -75.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 400.00 -75.00 L 450.00 -50.00 L 400.00 -25.00 L 350.00 -50.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.20357425110511262s">
+<g class="grass-anim" style="animation-delay: -1.7020397203671362s">
 <path d="M 349.96 -70.46 L 346.96 -74.46 M 349.96 -70.46 L 351.96 -75.46" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 450.00 -50.00 L 500.00 -25.00 L 450.00 0.00 L 400.00 -25.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M 500.00 -25.00 L 550.00 0.00 L 500.00 25.00 L 450.00 0.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 550.00 0.00 L 600.00 25.00 L 550.00 50.00 L 500.00 25.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.6183545116791911s">
+<g class="grass-anim" style="animation-delay: -1.0222997677738475s">
 <path d="M 557.43 22.04 L 554.43 18.04 M 557.43 22.04 L 559.43 17.04" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 600.00 25.00 L 650.00 50.00 L 600.00 75.00 L 550.00 50.00 Z" style="fill:#81c784; stroke:none;" />
@@ -536,11 +536,11 @@
 <path d="M 800.00 125.00 L 850.00 150.00 L 800.00 175.00 L 750.00 150.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 850.00 150.00 L 900.00 175.00 L 850.00 200.00 L 800.00 175.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 0.00 -225.00 L 50.00 -200.00 L 0.00 -175.00 L -50.00 -200.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.5976815638701569s">
+<g class="grass-anim" style="animation-delay: -0.2022358691382773s">
 <path d="M -57.01 -225.98 L -60.01 -229.98 M -57.01 -225.98 L -55.01 -230.98" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 50.00 -200.00 L 100.00 -175.00 L 50.00 -150.00 L 0.00 -175.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.8713206166247351s">
+<g class="grass-anim" style="animation-delay: -1.9442398073427816s">
 <path d="M 5.84 -185.33 L 2.84 -189.33 M 5.84 -185.33 L 7.84 -190.33" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 100.00 -175.00 L 150.00 -150.00 L 100.00 -125.00 L 50.00 -150.00 Z" style="fill:#81c784; stroke:none;" />
@@ -557,22 +557,22 @@
 <path d="M 230.00 -100.00 L 200.00 -85.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 200.00 -115.00 L 170.00 -100.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 250.00 -100.00 L 300.00 -75.00 L 250.00 -50.00 L 200.00 -75.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.23440678575355345s">
+<g class="grass-anim" style="animation-delay: -1.20425285787311s">
 <path d="M 231.91 -70.42 L 228.91 -74.42 M 231.91 -70.42 L 233.91 -75.42" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 300.00 -75.00 L 350.00 -50.00 L 300.00 -25.00 L 250.00 -50.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.3002042997228433s">
+<g class="grass-anim" style="animation-delay: -0.2843173226104878s">
 <path d="M 300.64 -55.58 L 297.64 -59.58 M 300.64 -55.58 L 302.64 -60.58" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 350.00 -50.00 L 400.00 -25.00 L 350.00 0.00 L 300.00 -25.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.5663871605200714s">
+<g class="grass-anim" style="animation-delay: -1.1649773549795714s">
 <path d="M 333.01 -18.69 L 330.01 -22.69 M 333.01 -18.69 L 335.01 -23.69" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 400.00 -25.00 L 450.00 0.00 L 400.00 25.00 L 350.00 0.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 450.00 0.00 L 500.00 25.00 L 450.00 50.00 L 400.00 25.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M 500.00 25.00 L 550.00 50.00 L 500.00 75.00 L 450.00 50.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M 550.00 50.00 L 600.00 75.00 L 550.00 100.00 L 500.00 75.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.6958873262126681s">
+<g class="grass-anim" style="animation-delay: -1.4745189316377627s">
 <path d="M 495.04 53.28 L 492.04 49.28 M 495.04 53.28 L 497.04 48.28" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 600.00 75.00 L 650.00 100.00 L 600.00 125.00 L 550.00 100.00 Z" style="fill:#81c784; stroke:none;" />
@@ -593,7 +593,7 @@
 <path d="M -50.00 -200.00 L 0.00 -175.00 L -50.00 -150.00 L -100.00 -175.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 0.00 -175.00 L 50.00 -150.00 L 0.00 -125.00 L -50.00 -150.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 50.00 -150.00 L 100.00 -125.00 L 50.00 -100.00 L 0.00 -125.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.25664487739820463s">
+<g class="grass-anim" style="animation-delay: -1.625816585061487s">
 <path d="M 2.37 -136.41 L -0.63 -140.41 M 2.37 -136.41 L 4.37 -141.41" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 100.00 -125.00 L 150.00 -100.00 L 100.00 -75.00 L 50.00 -100.00 Z" style="fill:#81c784; stroke:none;" />
@@ -612,7 +612,7 @@
 <path d="M 250.00 -50.00 L 300.00 -25.00 L 250.00 0.00 L 200.00 -25.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M 300.00 -25.00 L 350.00 0.00 L 300.00 25.00 L 250.00 0.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 350.00 0.00 L 400.00 25.00 L 350.00 50.00 L 300.00 25.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.3917820008146382s">
+<g class="grass-anim" style="animation-delay: -1.6788559358469315s">
 <path d="M 310.92 -0.44 L 307.92 -4.44 M 310.92 -0.44 L 312.92 -5.44" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 400.00 25.00 L 450.00 50.00 L 400.00 75.00 L 350.00 50.00 Z" style="fill:#81c784; stroke:none;" />
@@ -620,7 +620,7 @@
 <path d="M 500.00 75.00 L 550.00 100.00 L 500.00 125.00 L 450.00 100.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 550.00 100.00 L 600.00 125.00 L 550.00 150.00 L 500.00 125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 600.00 125.00 L 650.00 150.00 L 600.00 175.00 L 550.00 150.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.3577557478311932s">
+<g class="grass-anim" style="animation-delay: -1.1690987194519231s">
 <path d="M 585.53 153.12 L 582.53 149.12 M 585.53 153.12 L 587.53 148.12" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 650.00 150.00 L 700.00 175.00 L 650.00 200.00 L 600.00 175.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -698,20 +698,20 @@
 <path d="M 190.00 -20.00 L 200.00 -15.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 160.00 -5.00 L 170.00 0.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 250.00 0.00 L 300.00 25.00 L 250.00 50.00 L 200.00 25.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.48176620311306184s">
+<g class="grass-anim" style="animation-delay: -1.4499983801359115s">
 <path d="M 269.79 18.45 L 266.79 14.45 M 269.79 18.45 L 271.79 13.45" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 300.00 25.00 L 350.00 50.00 L 300.00 75.00 L 250.00 50.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.0930934282073608s">
+<g class="grass-anim" style="animation-delay: -1.7596219872743082s">
 </g>
 <path d="M 350.00 50.00 L 400.00 75.00 L 350.00 100.00 L 300.00 75.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 400.00 75.00 L 450.00 100.00 L 400.00 125.00 L 350.00 100.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.6776882121297423s">
+<g class="grass-anim" style="animation-delay: -0.9072633204191212s">
 <path d="M 377.49 86.16 L 374.49 82.16 M 377.49 86.16 L 379.49 81.16" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 450.00 100.00 L 500.00 125.00 L 450.00 150.00 L 400.00 125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 500.00 125.00 L 550.00 150.00 L 500.00 175.00 L 450.00 150.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.8063772268485596s">
+<g class="grass-anim" style="animation-delay: -0.5101968835372823s">
 <path d="M 460.70 139.81 L 457.70 135.81 M 460.70 139.81 L 462.70 134.81" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 550.00 150.00 L 600.00 175.00 L 550.00 200.00 L 500.00 175.00 Z" style="fill:#81c784; stroke:none;" />
@@ -729,7 +729,7 @@
 <path d="M 650.00 200.00 L 700.00 225.00 L 650.00 250.00 L 600.00 225.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 700.00 225.00 L 750.00 250.00 L 700.00 275.00 L 650.00 250.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M -150.00 -150.00 L -100.00 -125.00 L -150.00 -100.00 L -200.00 -125.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.9159667239030236s">
+<g class="grass-anim" style="animation-delay: -0.18575923574577713s">
 <path d="M -166.45 -118.50 L -169.45 -122.50 M -166.45 -118.50 L -164.45 -123.50" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M -100.00 -125.00 L -50.00 -100.00 L -100.00 -75.00 L -150.00 -100.00 Z" style="fill:#81c784; stroke:none;" />
@@ -746,11 +746,11 @@
 <path d="M -50.00 -90.00 L -80.00 -75.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 0.00 -75.00 L 50.00 -50.00 L 0.00 -25.00 L -50.00 -50.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 50.00 -50.00 L 100.00 -25.00 L 50.00 0.00 L 0.00 -25.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.677349226895898s">
+<g class="grass-anim" style="animation-delay: -1.3299232650231967s">
 <path d="M 25.96 -36.70 L 22.96 -40.70 M 25.96 -36.70 L 27.96 -41.70" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 100.00 -25.00 L 150.00 0.00 L 100.00 25.00 L 50.00 0.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.3802957160403975s">
+<g class="grass-anim" style="animation-delay: -1.3183199829860963s">
 <path d="M 53.44 -20.17 L 50.44 -24.17 M 53.44 -20.17 L 55.44 -25.17" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 150.00 0.00 L 200.00 25.00 L 150.00 50.00 L 100.00 25.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -771,7 +771,7 @@
 <path d="M 400.00 125.00 L 450.00 150.00 L 400.00 175.00 L 350.00 150.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 450.00 150.00 L 500.00 175.00 L 450.00 200.00 L 400.00 175.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 500.00 175.00 L 550.00 200.00 L 500.00 225.00 L 450.00 200.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.0207065778974733s">
+<g class="grass-anim" style="animation-delay: -0.08895616039935783s">
 <path d="M 511.17 205.04 L 508.17 201.04 M 511.17 205.04 L 513.17 200.04" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 550.00 200.00 L 600.00 225.00 L 550.00 250.00 L 500.00 225.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -786,11 +786,11 @@
 <path d="M 580.00 225.00 L 550.00 240.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 550.00 210.00 L 520.00 225.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 600.00 225.00 L 650.00 250.00 L 600.00 275.00 L 550.00 250.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.011514931012605478s">
+<g class="grass-anim" style="animation-delay: -1.2568307024171925s">
 <path d="M 582.08 250.61 L 579.08 246.61 M 582.08 250.61 L 584.08 245.61" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 650.00 250.00 L 700.00 275.00 L 650.00 300.00 L 600.00 275.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.6847731564457502s">
+<g class="grass-anim" style="animation-delay: -0.3939548021327084s">
 <path d="M 648.58 283.46 L 645.58 279.46 M 648.58 283.46 L 650.58 278.46" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M -200.00 -125.00 L -150.00 -100.00 L -200.00 -75.00 L -250.00 -100.00 Z" style="fill:#66bb6a; stroke:none;" />
@@ -809,7 +809,7 @@
 <path d="M -50.00 -50.00 L 0.00 -25.00 L -50.00 0.00 L -100.00 -25.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 0.00 -25.00 L 50.00 0.00 L 0.00 25.00 L -50.00 0.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 50.00 0.00 L 100.00 25.00 L 50.00 50.00 L 0.00 25.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.3287707810588909s">
+<g class="grass-anim" style="animation-delay: -0.7391175349450507s">
 <path d="M 43.53 20.33 L 40.53 16.33 M 43.53 20.33 L 45.53 15.33" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 100.00 25.00 L 150.00 50.00 L 100.00 75.00 L 50.00 50.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -916,12 +916,12 @@
 <path d="M 490.00 230.00 L 500.00 235.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 460.00 245.00 L 470.00 250.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 550.00 250.00 L 600.00 275.00 L 550.00 300.00 L 500.00 275.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.8394440357179889s">
+<g class="grass-anim" style="animation-delay: -1.1359815748777893s">
 <path d="M 529.49 255.29 L 526.49 251.29 M 529.49 255.29 L 531.49 250.29" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 600.00 275.00 L 650.00 300.00 L 600.00 325.00 L 550.00 300.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -250.00 -100.00 L -200.00 -75.00 L -250.00 -50.00 L -300.00 -75.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.02546055941310832s">
+<g class="grass-anim" style="animation-delay: -0.04376894046198676s">
 <path d="M -243.14 -70.15 L -246.14 -74.15 M -243.14 -70.15 L -241.14 -75.15" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M -200.00 -75.00 L -150.00 -50.00 L -200.00 -25.00 L -250.00 -50.00 Z" style="fill:#66bb6a; stroke:none;" />
@@ -939,7 +939,7 @@
 <path d="M -100.00 -25.00 L -50.00 0.00 L -100.00 25.00 L -150.00 0.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -50.00 0.00 L 0.00 25.00 L -50.00 50.00 L -100.00 25.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 0.00 25.00 L 50.00 50.00 L 0.00 75.00 L -50.00 50.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.7023831180173972s">
+<g class="grass-anim" style="animation-delay: -1.5268115346968383s">
 <path d="M -50.94 29.16 L -53.94 25.16 M -50.94 29.16 L -48.94 24.16" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 50.00 50.00 L 100.00 75.00 L 50.00 100.00 L 0.00 75.00 Z" style="fill:#bdc3c7; stroke:none;" />
@@ -956,11 +956,11 @@
 <path d="M 100.00 75.00 L 150.00 100.00 L 100.00 125.00 L 50.00 100.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 150.00 100.00 L 200.00 125.00 L 150.00 150.00 L 100.00 125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 200.00 125.00 L 250.00 150.00 L 200.00 175.00 L 150.00 150.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.5024912747504935s">
+<g class="grass-anim" style="animation-delay: -1.3134018823416314s">
 <path d="M 146.02 131.54 L 143.02 127.54 M 146.02 131.54 L 148.02 126.54" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 250.00 150.00 L 300.00 175.00 L 250.00 200.00 L 200.00 175.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.971124183674783s">
+<g class="grass-anim" style="animation-delay: -0.39671282972139776s">
 <path d="M 213.99 161.04 L 210.99 157.04 M 213.99 161.04 L 215.99 156.04" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 300.00 175.00 L 350.00 200.00 L 300.00 225.00 L 250.00 200.00 Z" style="fill:#81c784; stroke:none;" />
@@ -1004,6 +1004,7 @@
 <path d="M -90.00 70.00 L -100.00 65.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M -110.00 30.00 L -100.00 35.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M -140.00 45.00 L -130.00 50.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
+<circle cx="-100" cy="50" r="4" fill="#FF9800" stroke="white" stroke-width="1" class="citizen" style="animation-delay: -0.037210923662442386s" />
 <path d="M -50.00 50.00 L 0.00 75.00 L -50.00 100.00 L -100.00 75.00 Z" style="fill:#bdc3c7; stroke:none;" />
 <path d="M -50.00 60.00 L -20.00 75.00 L -50.00 90.00 L -80.00 75.00" style="fill:#34495e; stroke:none;" />
 <path d="M -20.00 75.00 L -50.00 90.00 L -40.00 95.00 L -10.00 80.00" style="fill:#34495e; stroke:none;" />
@@ -1028,7 +1029,7 @@
 <path d="M -40.00 95.00 L -30.00 100.00" style="fill:none; stroke:#ffffff; stroke-width:3; opacity:0.8;" />
 <path d="M 50.00 100.00 L 100.00 125.00 L 50.00 150.00 L 0.00 125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 100.00 125.00 L 150.00 150.00 L 100.00 175.00 L 50.00 150.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.9087529955743503s">
+<g class="grass-anim" style="animation-delay: -0.03619637683554844s">
 <path d="M 91.12 153.24 L 88.12 149.24 M 91.12 153.24 L 93.12 148.24" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 150.00 150.00 L 200.00 175.00 L 150.00 200.00 L 100.00 175.00 Z" style="fill:#81c784; stroke:none;" />
@@ -1038,42 +1039,42 @@
 <path d="M 350.00 250.00 L 400.00 275.00 L 350.00 300.00 L 300.00 275.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 400.00 275.00 L 450.00 300.00 L 400.00 325.00 L 350.00 300.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 450.00 300.00 L 500.00 325.00 L 450.00 350.00 L 400.00 325.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.7792873086073744s">
+<g class="grass-anim" style="animation-delay: -0.549837199470391s">
 <path d="M 405.70 303.71 L 402.70 299.71 M 405.70 303.71 L 407.70 298.71" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 500.00 325.00 L 550.00 350.00 L 500.00 375.00 L 450.00 350.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.503568015618072s">
+<g class="grass-anim" style="animation-delay: -1.1377837242389623s">
 <path d="M 442.98 336.10 L 439.98 332.10 M 442.98 336.10 L 444.98 331.10" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M -350.00 -50.00 L -300.00 -25.00 L -350.00 0.00 L -400.00 -25.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -300.00 -25.00 L -250.00 0.00 L -300.00 25.00 L -350.00 0.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M -250.00 0.00 L -200.00 25.00 L -250.00 50.00 L -300.00 25.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -200.00 25.00 L -150.00 50.00 L -200.00 75.00 L -250.00 50.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.7197926043645178s">
+<g class="grass-anim" style="animation-delay: -1.8192952267025453s">
 <circle cx="-180.47" cy="47.19" r="2" fill="#b5ead7" />
 </g>
 <path d="M -150.00 50.00 L -100.00 75.00 L -150.00 100.00 L -200.00 75.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -100.00 75.00 L -50.00 100.00 L -100.00 125.00 L -150.00 100.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -50.00 100.00 L 0.00 125.00 L -50.00 150.00 L -100.00 125.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 0.00 125.00 L 50.00 150.00 L 0.00 175.00 L -50.00 150.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.16410590088209687s">
+<g class="grass-anim" style="animation-delay: -0.12883053068787187s">
 <path d="M -51.32 127.54 L -54.32 123.54 M -51.32 127.54 L -49.32 122.54" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 50.00 150.00 L 100.00 175.00 L 50.00 200.00 L 0.00 175.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M 100.00 175.00 L 150.00 200.00 L 100.00 225.00 L 50.00 200.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.1007555180938189s">
+<g class="grass-anim" style="animation-delay: -0.844379325134665s">
 <path d="M 77.46 179.41 L 74.46 175.41 M 77.46 179.41 L 79.46 174.41" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 150.00 200.00 L 200.00 225.00 L 150.00 250.00 L 100.00 225.00 Z" style="fill:#66bb6a; stroke:none;" />
 <path d="M 200.00 225.00 L 250.00 250.00 L 200.00 275.00 L 150.00 250.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 250.00 250.00 L 300.00 275.00 L 250.00 300.00 L 200.00 275.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.08550299991266885s">
+<g class="grass-anim" style="animation-delay: -1.6640388151503844s">
 <path d="M 221.02 250.39 L 218.02 246.39 M 221.02 250.39 L 223.02 245.39" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 300.00 275.00 L 350.00 300.00 L 300.00 325.00 L 250.00 300.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 350.00 300.00 L 400.00 325.00 L 350.00 350.00 L 300.00 325.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 400.00 325.00 L 450.00 350.00 L 400.00 375.00 L 350.00 350.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.0883594875752427s">
+<g class="grass-anim" style="animation-delay: -1.0863116270910547s">
 <path d="M 404.42 357.09 L 401.42 353.09 M 404.42 357.09 L 406.42 352.09" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 450.00 350.00 L 500.00 375.00 L 450.00 400.00 L 400.00 375.00 Z" style="fill:#66bb6a; stroke:none;" />
@@ -1083,7 +1084,7 @@
 <path d="M -250.00 50.00 L -200.00 75.00 L -250.00 100.00 L -300.00 75.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -200.00 75.00 L -150.00 100.00 L -200.00 125.00 L -250.00 100.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M -150.00 100.00 L -100.00 125.00 L -150.00 150.00 L -200.00 125.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -1.8156952651558695s">
+<g class="grass-anim" style="animation-delay: -1.6504978059705302s">
 <path d="M -189.67 107.18 L -192.67 103.18 M -189.67 107.18 L -187.67 102.18" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M -100.00 125.00 L -50.00 150.00 L -100.00 175.00 L -150.00 150.00 Z" style="fill:#81c784; stroke:none;" />
@@ -1091,7 +1092,7 @@
 <path d="M 0.00 175.00 L 50.00 200.00 L 0.00 225.00 L -50.00 200.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 50.00 200.00 L 100.00 225.00 L 50.00 250.00 L 0.00 225.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 100.00 225.00 L 150.00 250.00 L 100.00 275.00 L 50.00 250.00 Z" style="fill:#a5d6a7; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.38347430731733945s">
+<g class="grass-anim" style="animation-delay: -1.4677250120494798s">
 <circle cx="82.12" cy="254.25" r="2" fill="#e2f0cb" />
 </g>
 <path d="M 150.00 250.00 L 200.00 275.00 L 150.00 300.00 L 100.00 275.00 Z" style="fill:#81c784; stroke:none;" />
@@ -1099,7 +1100,7 @@
 <path d="M 250.00 300.00 L 300.00 325.00 L 250.00 350.00 L 200.00 325.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 300.00 325.00 L 350.00 350.00 L 300.00 375.00 L 250.00 350.00 Z" style="fill:#81c784; stroke:none;" />
 <path d="M 350.00 350.00 L 400.00 375.00 L 350.00 400.00 L 300.00 375.00 Z" style="fill:#66bb6a; stroke:none;" />
-<g class="grass-anim" style="animation-delay: -0.21887702259609365s">
+<g class="grass-anim" style="animation-delay: -1.6225184567281579s">
 <path d="M 323.49 355.90 L 320.49 351.90 M 323.49 355.90 L 325.49 350.90" style="fill:none; stroke:#76c47c; stroke-width:1.5;" />
 </g>
 <path d="M 400.00 375.00 L 450.00 400.00 L 400.00 425.00 L 350.00 400.00 Z" style="fill:#66bb6a; stroke:none;" />
@@ -1293,9 +1294,9 @@
 <path d="M 11.00 -85.00 L 15.00 -83.00 L 19.00 -85.00 L 15.00 -87.00" style="fill:#2d3436; stroke:none;" />
 <path d="M 11.00 -85.00 L 15.00 -83.00 L 19.00 -85.00 L 15.00 -87.00 Z" style="fill:none; stroke:#f58469; stroke-width:1;" />
 <g class="smoke-stack">
-<circle cx="0" cy="-65" r="3.0169050893592306" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -0.13284664733247642s;" />
-<circle cx="0" cy="-65" r="3.506109200113591" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -0.5907630553767406s;" />
-<circle cx="0" cy="-65" r="3.4141209657629696" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -0.9013964475751474s;" />
+<circle cx="0" cy="-65" r="4.620220636394963" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -0.6411088445770478s;" />
+<circle cx="0" cy="-65" r="4.886317086335351" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -1.3475409827420528s;" />
+<circle cx="0" cy="-65" r="4.138339242635353" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -2.137950615025085s;" />
 </g>
 <ellipse cx="300.00" cy="0.00" rx="40" ry="20" fill="rgba(0, 0, 0, 0.2)" />
 <ellipse cx="300.00" cy="0.00" rx="24" ry="14.4" fill="rgba(0,0,0,0.15)" />
@@ -1420,97 +1421,96 @@
 <ellipse cx="314.00" cy="-93.00" rx="3" ry="1.5" fill="#e67e22" />
 <ellipse cx="314.00" cy="-93.00" rx="1.5" ry="0.7" fill="#d35400" />
 <g class="smoke-stack">
-<circle cx="300" cy="-65" r="4.13252132262407" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -0.22686031464384504s;" />
-<circle cx="300" cy="-65" r="3.3625615616586844" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -2.5089645390950936s;" />
-<circle cx="300" cy="-65" r="3.5700493766467387" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -0.09285700267313579s;" />
+<circle cx="300" cy="-65" r="4.919388913283706" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -2.9610599960309054s;" />
+<circle cx="300" cy="-65" r="3.679735263742475" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -2.8975796675147856s;" />
+<circle cx="300" cy="-65" r="3.8004653988787997" fill="rgba(255,255,255,0.4)" class="smoke" style="animation: smokeRise 4s ease-out infinite; animation-delay: -0.09397875929238753s;" />
 </g>
 <g class="birds" opacity="0.6">
-<path d="M -253.06314735902706 -199.40438961323775 L -248.06314735902706 -197.40438961323775 L -243.06314735902706 -199.40438961323775" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 15.33741164606843s; animation-delay:-13.094321478009189s;" />
-<path d="M -4.466720380620529 -390.88019192428055 L 0.5332796193794707 -388.88019192428055 L 5.533279619379471 -390.88019192428055" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 16.86033095847281s; animation-delay:-14.337632552296123s;" />
-<path d="M 188.87218440805054 -340.783928329192 L 193.87218440805054 -338.783928329192 L 198.87218440805054 -340.783928329192" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 17.52799376497945s; animation-delay:-15.676660959137118s;" />
-<path d="M -174.82501822798838 -187.61693051524333 L -169.82501822798838 -185.61693051524333 L -164.82501822798838 -187.61693051524333" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 17.074318134791483s; animation-delay:-16.20826292173468s;" />
-<path d="M -244.78078463408806 -191.49868251375943 L -239.78078463408806 -189.49868251375943 L -234.78078463408806 -191.49868251375943" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 23.884833564543754s; animation-delay:-14.550488896336667s;" />
+<path d="M 42.38784941473381 -148.00316172067085 L 47.38784941473381 -146.00316172067085 L 52.38784941473381 -148.00316172067085" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 15.982733433214056s; animation-delay:-7.9205129463682455s;" />
+<path d="M 283.82366469783165 -303.7354001904365 L 288.82366469783165 -301.7354001904365 L 293.82366469783165 -303.7354001904365" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 22.723459160113407s; animation-delay:-11.367524126564222s;" />
+<path d="M -241.61004080756368 -158.17988491239072 L -236.61004080756368 -156.17988491239072 L -231.61004080756368 -158.17988491239072" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 22.459676645705894s; animation-delay:-0.47643179274774017s;" />
+<path d="M 292.33568469794204 -388.5852683393118 L 297.33568469794204 -386.5852683393118 L 302.33568469794204 -388.5852683393118" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 18.87300665907469s; animation-delay:-2.881707673774261s;" />
+<path d="M 136.7318620632024 -284.68126403222465 L 141.7318620632024 -282.68126403222465 L 146.7318620632024 -284.68126403222465" fill="none" stroke="#333" stroke-width="1.5" class="bird" style="animation-duration: 16.761589573573374s; animation-delay:-16.954972175856696s;" />
 </g>
 <g class="cloud-base c-fast" filter="url(#cloudBlur)">
-<ellipse cx="74.33" cy="-422.96" rx="72" ry="36" fill="#ffffff" />
-<circle cx="76.64" cy="-428.13" r="30.294293557459948" fill="#ffffff" />
-<circle cx="75.00" cy="-425.73" r="26.03027475725401" fill="#ffffff" />
-<circle cx="88.83" cy="-436.88" r="33.22172837913207" fill="#ffffff" />
-<circle cx="34.40" cy="-439.26" r="37.3585561428096" fill="#ffffff" />
-<circle cx="27.52" cy="-429.93" r="42.50722347022298" fill="#ffffff" />
-<ellipse cx="515.95" cy="-335.84" rx="72" ry="36" fill="#ffffff" />
-<circle cx="543.06" cy="-352.69" r="36.51451493965981" fill="#ffffff" />
-<circle cx="481.43" cy="-347.90" r="35.480581717186574" fill="#ffffff" />
-<circle cx="527.14" cy="-353.52" r="32.378716079666354" fill="#ffffff" />
-<circle cx="553.48" cy="-358.16" r="39.831823437383754" fill="#ffffff" />
-<circle cx="543.40" cy="-349.37" r="41.40832519920619" fill="#ffffff" />
-<circle cx="480.17" cy="-359.37" r="38.825880224914435" fill="#ffffff" />
-<circle cx="535.13" cy="-354.73" r="33.961561013502724" fill="#ffffff" />
-<ellipse cx="321.30" cy="-227.63" rx="72" ry="36" fill="#ffffff" />
-<circle cx="366.89" cy="-232.64" r="36.879031357600816" fill="#ffffff" />
-<circle cx="291.83" cy="-246.25" r="31.93748005437976" fill="#ffffff" />
-<circle cx="351.57" cy="-251.62" r="34.480366938559996" fill="#ffffff" />
-<circle cx="277.51" cy="-229.17" r="26.056566074916365" fill="#ffffff" />
-<circle cx="347.17" cy="-238.74" r="42.38791904247405" fill="#ffffff" />
-<circle cx="282.84" cy="-249.67" r="38.765454957649375" fill="#ffffff" />
-<circle cx="310.61" cy="-239.35" r="33.21191458150294" fill="#ffffff" />
-<circle cx="297.27" cy="-248.29" r="31.767932816905937" fill="#ffffff" />
-<ellipse cx="1026.49" cy="-171.37" rx="72" ry="36" fill="#ffffff" />
-<circle cx="987.24" cy="-193.65" r="28.306704024828118" fill="#ffffff" />
-<circle cx="1021.78" cy="-183.29" r="26.816868576800577" fill="#ffffff" />
-<circle cx="1006.24" cy="-177.53" r="43.27864616432213" fill="#ffffff" />
-<circle cx="1073.18" cy="-171.88" r="36.54985289033028" fill="#ffffff" />
-<circle cx="1014.08" cy="-175.92" r="39.73352683682555" fill="#ffffff" />
-<circle cx="996.43" cy="-185.93" r="33.965758694320826" fill="#ffffff" />
-<circle cx="1056.68" cy="-193.08" r="29.053934066132694" fill="#ffffff" />
-<circle cx="1070.52" cy="-187.21" r="38.31632775251247" fill="#ffffff" />
+<ellipse cx="297.19" cy="-166.62" rx="72" ry="36" fill="#ffffff" />
+<circle cx="257.96" cy="-188.24" r="33.331854138209934" fill="#ffffff" />
+<circle cx="306.02" cy="-190.49" r="35.68965601520402" fill="#ffffff" />
+<circle cx="301.72" cy="-179.02" r="40.67277795847716" fill="#ffffff" />
+<circle cx="324.03" cy="-170.64" r="29.925951512963664" fill="#ffffff" />
+<circle cx="318.39" cy="-172.07" r="27.122558670286498" fill="#ffffff" />
+<circle cx="316.36" cy="-187.49" r="31.74989820380303" fill="#ffffff" />
+<ellipse cx="736.24" cy="-354.80" rx="72" ry="36" fill="#ffffff" />
+<circle cx="701.56" cy="-372.58" r="34.91361546746068" fill="#ffffff" />
+<circle cx="772.93" cy="-354.91" r="45.449615431898316" fill="#ffffff" />
+<circle cx="766.35" cy="-373.77" r="37.36417413512179" fill="#ffffff" />
+<circle cx="697.23" cy="-378.09" r="25.25105699700956" fill="#ffffff" />
+<circle cx="733.41" cy="-377.22" r="35.487279141929825" fill="#ffffff" />
+<circle cx="759.32" cy="-365.56" r="40.629130860173795" fill="#ffffff" />
+<circle cx="761.11" cy="-373.94" r="43.019803711953806" fill="#ffffff" />
+<ellipse cx="1075.83" cy="-74.28" rx="72" ry="36" fill="#ffffff" />
+<circle cx="1046.06" cy="-81.86" r="33.10854433300292" fill="#ffffff" />
+<circle cx="1097.96" cy="-89.86" r="32.42074508065332" fill="#ffffff" />
+<circle cx="1059.59" cy="-95.74" r="27.803098877533937" fill="#ffffff" />
+<circle cx="1112.00" cy="-88.44" r="43.212685396418046" fill="#ffffff" />
+<circle cx="1092.71" cy="-79.45" r="44.91696948168288" fill="#ffffff" />
+<ellipse cx="595.92" cy="-48.80" rx="72" ry="36" fill="#ffffff" />
+<circle cx="593.95" cy="-52.53" r="45.63729362568993" fill="#ffffff" />
+<circle cx="610.09" cy="-56.58" r="26.888780841089872" fill="#ffffff" />
+<circle cx="573.08" cy="-70.19" r="30.522219986094886" fill="#ffffff" />
+<circle cx="611.73" cy="-52.73" r="35.00257597966509" fill="#ffffff" />
+<circle cx="598.80" cy="-58.13" r="30.976802785255018" fill="#ffffff" />
+<circle cx="626.76" cy="-70.83" r="36.90598671035822" fill="#ffffff" />
+<circle cx="621.77" cy="-66.34" r="41.74514076024504" fill="#ffffff" />
+<circle cx="596.03" cy="-51.79" r="42.75578400825782" fill="#ffffff" />
 </g>
 <g class="cloud-base c-slow" filter="url(#cloudBlur)" opacity="0.7">
-<ellipse cx="371.88" cy="-153.48" rx="48" ry="24" fill="#ffffff" />
-<circle cx="393.38" cy="-157.79" r="27.757964753616818" fill="#ffffff" />
-<circle cx="343.83" cy="-155.21" r="22.09203060630334" fill="#ffffff" />
-<circle cx="353.41" cy="-162.45" r="29.934008780640085" fill="#ffffff" />
-<circle cx="398.34" cy="-153.75" r="31.833810682302552" fill="#ffffff" />
-<circle cx="343.63" cy="-163.92" r="26.691549278201286" fill="#ffffff" />
-<ellipse cx="519.67" cy="-423.84" rx="48" ry="24" fill="#ffffff" />
-<circle cx="502.97" cy="-424.63" r="18.50998096506613" fill="#ffffff" />
-<circle cx="541.24" cy="-438.05" r="28.296915160200882" fill="#ffffff" />
-<circle cx="512.42" cy="-434.88" r="22.411486232476474" fill="#ffffff" />
-<circle cx="527.39" cy="-436.88" r="30.33194223642188" fill="#ffffff" />
-<circle cx="492.99" cy="-437.99" r="18.02196533015061" fill="#ffffff" />
-<ellipse cx="466.49" cy="-384.28" rx="48" ry="24" fill="#ffffff" />
-<circle cx="489.09" cy="-392.05" r="28.956832101091404" fill="#ffffff" />
-<circle cx="442.94" cy="-389.37" r="28.36393984126167" fill="#ffffff" />
-<circle cx="436.55" cy="-397.51" r="21.080424227467322" fill="#ffffff" />
-<circle cx="496.47" cy="-392.72" r="25.845953132142984" fill="#ffffff" />
-<circle cx="451.57" cy="-390.03" r="26.50032097317116" fill="#ffffff" />
-<circle cx="472.36" cy="-388.88" r="24.326464922869917" fill="#ffffff" />
-<circle cx="456.39" cy="-393.32" r="27.50938702319545" fill="#ffffff" />
-<circle cx="487.40" cy="-392.85" r="29.316346051583242" fill="#ffffff" />
-<ellipse cx="162.05" cy="-151.93" rx="48" ry="24" fill="#ffffff" />
-<circle cx="163.03" cy="-152.59" r="22.409404091648923" fill="#ffffff" />
-<circle cx="162.60" cy="-165.04" r="28.030278057016105" fill="#ffffff" />
-<circle cx="178.42" cy="-167.24" r="27.635010602821644" fill="#ffffff" />
-<circle cx="131.16" cy="-167.92" r="22.96155246527166" fill="#ffffff" />
-<circle cx="142.92" cy="-161.01" r="27.161626690932714" fill="#ffffff" />
-<circle cx="134.89" cy="-163.18" r="29.157847507901465" fill="#ffffff" />
-<circle cx="175.63" cy="-167.82" r="27.50696003195064" fill="#ffffff" />
-<ellipse cx="241.26" cy="-224.19" rx="48" ry="24" fill="#ffffff" />
-<circle cx="222.01" cy="-226.38" r="17.45661730128298" fill="#ffffff" />
-<circle cx="254.05" cy="-234.28" r="28.070246075365688" fill="#ffffff" />
-<circle cx="248.02" cy="-225.21" r="31.97772511410405" fill="#ffffff" />
-<circle cx="229.53" cy="-239.49" r="26.94043723632117" fill="#ffffff" />
-<circle cx="210.90" cy="-231.13" r="29.90070588843586" fill="#ffffff" />
-<circle cx="223.28" cy="-226.59" r="19.15145078142266" fill="#ffffff" />
-<circle cx="272.69" cy="-235.74" r="18.061574179056983" fill="#ffffff" />
-<circle cx="230.90" cy="-225.60" r="19.130160435359528" fill="#ffffff" />
-<ellipse cx="968.59" cy="-86.90" rx="48" ry="24" fill="#ffffff" />
-<circle cx="969.95" cy="-98.41" r="29.45505540064053" fill="#ffffff" />
-<circle cx="951.13" cy="-91.93" r="17.472367307212647" fill="#ffffff" />
-<circle cx="991.75" cy="-100.84" r="19.34909398712337" fill="#ffffff" />
-<circle cx="947.62" cy="-98.88" r="21.508688363941083" fill="#ffffff" />
-<circle cx="999.96" cy="-96.42" r="27.393269645956934" fill="#ffffff" />
-<circle cx="972.28" cy="-88.16" r="22.774505685496823" fill="#ffffff" />
+<ellipse cx="335.58" cy="-420.76" rx="48" ry="24" fill="#ffffff" />
+<circle cx="361.39" cy="-425.09" r="18.492476419105" fill="#ffffff" />
+<circle cx="307.06" cy="-436.13" r="20.990136952435343" fill="#ffffff" />
+<circle cx="305.61" cy="-433.68" r="25.507130871375196" fill="#ffffff" />
+<circle cx="357.47" cy="-427.89" r="27.786889842973967" fill="#ffffff" />
+<circle cx="337.22" cy="-424.91" r="18.52441039202017" fill="#ffffff" />
+<circle cx="359.08" cy="-427.36" r="21.00013562667135" fill="#ffffff" />
+<ellipse cx="-226.77" cy="-379.83" rx="48" ry="24" fill="#ffffff" />
+<circle cx="-250.95" cy="-390.06" r="18.736716098129783" fill="#ffffff" />
+<circle cx="-215.88" cy="-383.19" r="20.613062206404443" fill="#ffffff" />
+<circle cx="-198.94" cy="-394.50" r="25.275297985107997" fill="#ffffff" />
+<circle cx="-199.88" cy="-382.81" r="30.561519289257603" fill="#ffffff" />
+<circle cx="-242.21" cy="-382.24" r="24.85821931744563" fill="#ffffff" />
+<circle cx="-250.18" cy="-394.51" r="20.22582141221196" fill="#ffffff" />
+<circle cx="-208.83" cy="-391.56" r="31.636399222937793" fill="#ffffff" />
+<ellipse cx="690.81" cy="-272.51" rx="48" ry="24" fill="#ffffff" />
+<circle cx="704.86" cy="-275.90" r="27.475261256656722" fill="#ffffff" />
+<circle cx="699.99" cy="-287.89" r="28.791163220785155" fill="#ffffff" />
+<circle cx="685.07" cy="-275.17" r="24.82422102762822" fill="#ffffff" />
+<circle cx="699.58" cy="-285.54" r="23.55336562144592" fill="#ffffff" />
+<circle cx="677.23" cy="-281.31" r="30.313667058810598" fill="#ffffff" />
+<circle cx="671.64" cy="-274.51" r="24.58614225822476" fill="#ffffff" />
+<circle cx="681.22" cy="-288.33" r="21.12492759991534" fill="#ffffff" />
+<circle cx="666.76" cy="-280.39" r="18.822445795359933" fill="#ffffff" />
+<ellipse cx="564.04" cy="-437.59" rx="48" ry="24" fill="#ffffff" />
+<circle cx="557.26" cy="-448.48" r="30.50837109593132" fill="#ffffff" />
+<circle cx="552.55" cy="-438.22" r="26.97308546491815" fill="#ffffff" />
+<circle cx="537.88" cy="-438.41" r="16.009635729551885" fill="#ffffff" />
+<circle cx="579.49" cy="-437.71" r="20.218328481165344" fill="#ffffff" />
+<circle cx="564.39" cy="-444.22" r="27.09472970033811" fill="#ffffff" />
+<circle cx="546.88" cy="-451.07" r="17.020565057250106" fill="#ffffff" />
+<circle cx="592.91" cy="-440.56" r="31.710979165658262" fill="#ffffff" />
+<ellipse cx="758.43" cy="-78.85" rx="48" ry="24" fill="#ffffff" />
+<circle cx="730.20" cy="-93.01" r="27.8594735812112" fill="#ffffff" />
+<circle cx="775.24" cy="-93.17" r="18.113136232163367" fill="#ffffff" />
+<circle cx="759.68" cy="-81.76" r="27.748258459883655" fill="#ffffff" />
+<circle cx="754.60" cy="-90.51" r="26.635754823500395" fill="#ffffff" />
+<circle cx="731.26" cy="-85.43" r="20.68059694106897" fill="#ffffff" />
+<circle cx="782.41" cy="-86.06" r="21.966688247160356" fill="#ffffff" />
+<ellipse cx="-48.63" cy="-387.55" rx="48" ry="24" fill="#ffffff" />
+<circle cx="-64.72" cy="-398.20" r="29.42952296873098" fill="#ffffff" />
+<circle cx="-68.21" cy="-400.55" r="31.903051139225006" fill="#ffffff" />
+<circle cx="-22.03" cy="-394.99" r="29.48621503489599" fill="#ffffff" />
+<circle cx="-43.11" cy="-401.35" r="31.425781755968877" fill="#ffffff" />
+<circle cx="-48.89" cy="-399.90" r="26.6142138056077" fill="#ffffff" />
+<circle cx="-54.45" cy="-390.85" r="17.515027491078882" fill="#ffffff" />
 </g></g>
     <!-- Sunlight Overlay -->
     <rect x="-168.42105263157896" y="-260.5263157894737" width="736.8421052631579" height="421.0526315789474" fill="url(#sunlight)" pointer-events="none" style="mix-blend-mode: overlay;" />
@@ -1520,21 +1520,21 @@
     
     <!-- Fireflies (Foreground Particles) -->
     <g class="fireflies" pointer-events="none">
-    <circle cx="190.26" cy="-217.62" r="1.9" fill="#fff59d" class="firefly" style="animation-delay:-2.934063984439335s; animation-duration:5.222284947265429s;" />
-<circle cx="725.91" cy="89.17" r="1.1" fill="#fff59d" class="firefly" style="animation-delay:-0.6869144463725813s; animation-duration:6.223884228554317s;" />
-<circle cx="772.28" cy="-28.35" r="1.0" fill="#fff59d" class="firefly" style="animation-delay:-4.135060648626198s; animation-duration:6.2007258413507955s;" />
-<circle cx="555.96" cy="187.70" r="1.9" fill="#fff59d" class="firefly" style="animation-delay:-1.154580366650488s; animation-duration:5.894408848489018s;" />
-<circle cx="740.06" cy="-318.24" r="2.0" fill="#fff59d" class="firefly" style="animation-delay:-1.9760036123324483s; animation-duration:5.827416889298024s;" />
-<circle cx="691.23" cy="5.32" r="1.8" fill="#fff59d" class="firefly" style="animation-delay:-1.9088812296019815s; animation-duration:5.289335434411367s;" />
-<circle cx="254.79" cy="-106.98" r="2.1" fill="#fff59d" class="firefly" style="animation-delay:-0.20502985177478616s; animation-duration:6.56932855364982s;" />
-<circle cx="802.08" cy="149.32" r="2.2" fill="#fff59d" class="firefly" style="animation-delay:-2.670601007864386s; animation-duration:3.690500787032017s;" />
-<circle cx="824.87" cy="-220.58" r="1.9" fill="#fff59d" class="firefly" style="animation-delay:-0.8785716633548152s; animation-duration:6.992518711985781s;" />
-<circle cx="461.75" cy="292.38" r="2.4" fill="#fff59d" class="firefly" style="animation-delay:-2.9327392228644045s; animation-duration:6.521305849622559s;" />
-<circle cx="215.26" cy="-179.35" r="1.8" fill="#fff59d" class="firefly" style="animation-delay:-3.22049359849659s; animation-duration:4.027000762077048s;" />
-<circle cx="74.35" cy="-84.99" r="1.3" fill="#fff59d" class="firefly" style="animation-delay:-2.1095677389231526s; animation-duration:3.9318924609927417s;" />
-<circle cx="227.47" cy="82.97" r="1.5" fill="#fff59d" class="firefly" style="animation-delay:-2.6923395766690565s; animation-duration:4.418256986081267s;" />
-<circle cx="878.85" cy="-192.30" r="1.6" fill="#fff59d" class="firefly" style="animation-delay:-3.881076731044945s; animation-duration:3.891676272860881s;" />
-<circle cx="40.01" cy="-391.17" r="1.6" fill="#fff59d" class="firefly" style="animation-delay:-0.9499133293625334s; animation-duration:3.623459826398001s;" />
+    <circle cx="637.11" cy="229.65" r="2.1" fill="#fff59d" class="firefly" style="animation-delay:-2.9943012711887045s; animation-duration:3.4209920666442466s;" />
+<circle cx="910.67" cy="-260.97" r="2.1" fill="#fff59d" class="firefly" style="animation-delay:-2.683570032187536s; animation-duration:4.206250176125909s;" />
+<circle cx="281.40" cy="2.65" r="1.8" fill="#fff59d" class="firefly" style="animation-delay:-4.700221443051717s; animation-duration:6.116957975580225s;" />
+<circle cx="20.93" cy="-294.53" r="1.9" fill="#fff59d" class="firefly" style="animation-delay:-0.7126082085893881s; animation-duration:3.172948417585124s;" />
+<circle cx="-108.49" cy="-374.94" r="2.2" fill="#fff59d" class="firefly" style="animation-delay:-4.9801664193735515s; animation-duration:3.1318659457077804s;" />
+<circle cx="106.30" cy="-37.88" r="2.5" fill="#fff59d" class="firefly" style="animation-delay:-0.2670805250044028s; animation-duration:6.479850919872036s;" />
+<circle cx="431.58" cy="217.12" r="1.7" fill="#fff59d" class="firefly" style="animation-delay:-3.235093925903512s; animation-duration:3.0745651500475923s;" />
+<circle cx="109.64" cy="214.77" r="1.6" fill="#fff59d" class="firefly" style="animation-delay:-0.010803115586935363s; animation-duration:3.3274420514023686s;" />
+<circle cx="-49.52" cy="-243.58" r="2.0" fill="#fff59d" class="firefly" style="animation-delay:-0.010691544273893072s; animation-duration:3.1020733193282437s;" />
+<circle cx="453.54" cy="-298.93" r="2.1" fill="#fff59d" class="firefly" style="animation-delay:-2.1842925769368904s; animation-duration:6.843424160907404s;" />
+<circle cx="523.02" cy="1.83" r="2.5" fill="#fff59d" class="firefly" style="animation-delay:-0.9248996751736549s; animation-duration:3.730929168006582s;" />
+<circle cx="-200.36" cy="57.15" r="1.9" fill="#fff59d" class="firefly" style="animation-delay:-2.78034999540443s; animation-duration:4.929816409140312s;" />
+<circle cx="757.22" cy="-82.25" r="1.3" fill="#fff59d" class="firefly" style="animation-delay:-0.1755405632890672s; animation-duration:6.597300818971789s;" />
+<circle cx="993.20" cy="11.89" r="1.5" fill="#fff59d" class="firefly" style="animation-delay:-4.800171578399386s; animation-duration:3.741881030521432s;" />
+<circle cx="1054.94" cy="-81.66" r="2.2" fill="#fff59d" class="firefly" style="animation-delay:-4.390414587305904s; animation-duration:3.6899708383427514s;" />
 </g>
     
     <!-- Floating Footer Info (No Background) -->
